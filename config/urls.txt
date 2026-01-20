@@ -1,0 +1,17 @@
+# Sample URLs for financial news scraping
+# Lines starting with # are comments
+
+# Yahoo Finance
+https://finance.yahoo.com/
+
+# MarketWatch
+https://www.marketwatch.com/latest-news
+
+# Reuters Business
+https://www.reuters.com/business/
+
+# CNBC Markets
+https://www.cnbc.com/markets/
+
+# Financial Times
+https://www.ft.com/
